@@ -1,5 +1,9 @@
 # NANDHA.DEV
 
+[Live portfolio](https://nandha-001.github.io/) · [KeepMind AI v4 live demo](https://keepmind-ai.shirs-nandhakumar-40e.workers.dev/) · [KeepMind AI v4 source](https://github.com/nandha-001/KeepMind-AI-ver4)
+
+KeepMind AI v4 is the featured independently built project. The portfolio includes actual sample screenshots and links to the live application and source repository.
+
 Personal portfolio of Nandha Kumar P. — final-year B.Tech Artificial Intelligence & Data Science student, Anand Institute of Higher Technology (2023–2027), CGPA 8.2/10.
 
 ## Project structure
@@ -66,4 +70,4 @@ If you chose portfolio instead, replace the remote URL with https://github.com/n
 
 ## Important
 
-This is a standalone copy of the current private portfolio, without hosting credentials, Git history or platform configuration. Both uploaded résumé variants now use CGPA 8.2/10. Review all claims and contact details before public publication. GitHub Pages deployment is not yet performed.
+This is a standalone copy of the current private portfolio, without hosting credentials, Git history or platform configuration. Both uploaded résumé variants now use CGPA 8.2/10. Review all claims and contact details before public publication. The portfolio is deployed via GitHub Pages.
